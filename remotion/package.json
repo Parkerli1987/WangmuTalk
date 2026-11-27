@@ -1,0 +1,19 @@
+{
+  "name": "wangmutalk",
+  "private": true,
+  "version": "0.2.0",
+  "description": "千万粉丝博主同款财经解说视频的 Remotion 组件库（深蓝 + 金）",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "gallery": "remotion render src/index.ts Gallery out/gallery.mp4"
+  },
+  "dependencies": {
+    "@fontsource/montserrat": "^5.3.0",
+    "@fontsource/rubik": "^5.3.0",
+    "@fontsource/zcool-qingke-huangyou": "^5.3.0",
+    "@remotion/cli": "^4.0.543",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.543"
+  }
+}

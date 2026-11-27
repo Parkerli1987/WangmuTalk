@@ -1,0 +1,8 @@
+.env
+node_modules/
+remotion/out/
+remotion/public/*
+!remotion/public/README.md
+*.mp4
+*.wav
+*.mp3
